@@ -16,8 +16,6 @@ This project is an interactive web application that enables users to search for 
   - Location description
   - Park category
   - District
-- **Responsive Design**: Clean and user-friendly interface
-- **Error Handling**: Graceful error messages for failed requests or no results
 
 ## Technologies Used
 
@@ -36,7 +34,7 @@ This project is an interactive web application that enables users to search for 
 5. View the results displayed below the search form
 
 
-## 🔗 API Information
+## API Information
 
 **API Endpoint**: `https://data.winnipeg.ca/resource/tx3d-pfxq.json`
 
@@ -51,25 +49,6 @@ This project is an interactive web application that enables users to search for 
 
 Data provided by the [City of Winnipeg Open Data catalogue](https://data.winnipeg.ca/)
 
-## Features in Detail
-
-### Search Algorithm
-- Case-insensitive search
-- Partial name matching (e.g., searching "Central" will find "Central Park", "Winnipeg Central Park", etc.)
-- Alphabetically sorted results
-
-### User Interface
-- Clean, centered layout
-- Visual feedback on hover for buttons
-- Styled result cards for easy reading
-- Header image for visual appeal
-
-
-
 ## License
 
 This project uses public data from the City of Winnipeg Open Data catalogue.
-
----
-
-**Last Updated**: February 2026
