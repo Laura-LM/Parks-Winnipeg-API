@@ -1,0 +1,46 @@
+/******w**************
+    Description: AJAX Using Open Data / CSS 
+*********************/
+body {
+    font-family: 'Roboto', sans-serif, Verdana, Tahoma, Arial;
+    margin: 20px;
+    text-align: center;
+}
+#searchForm {
+    margin-bottom: 20px;
+}
+input {
+    padding: 8px;
+    width: 250px;
+    margin-right: 10px;
+}
+
+/* Button Styles*/
+button {
+    padding: 8px 12px;
+    cursor: pointer;
+    background-color: #b30092;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+button:hover {
+    background-color: #b30092;
+}
+/* Results*/
+#results {
+    margin-top: 20px;
+    text-align: left;
+}
+.park {
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+    background-color: #f8f9fa;
+    margin-bottom: 5px;
+}
+/*Image*/
+.image {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+}

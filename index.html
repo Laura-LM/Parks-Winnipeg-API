@@ -1,0 +1,32 @@
+<!-------w------------
+    Description: AJAX Using Open Data 
+--------------------->
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<script src="script.js"></script>
+		<link rel="stylesheet" href="main.css" />
+		<title>My Open Data Assignment</title>
+	</head>
+<body>
+	<div>
+		<img class="image" src="image/image.jpg" alt="parks">
+	</div>
+	<!-- Search Form -->
+    <h2>Search for Parks by Name in Winnipeg</h2>
+    <form id="searchForm">
+        <input type="text" id="searchInput" placeholder="Enter park name" required>
+        <button type="submit">Search</button>
+    </form>
+	<!-- Results from API -->
+    <div id="results"></div>
+	<!-- Data Source -->
+	<p>Data provided by
+		<a href="https://data.winnipeg.ca/"
+		  >City of Winnipeg Open Data catalogue</a>.
+	</p>
+</body>
+</html>
